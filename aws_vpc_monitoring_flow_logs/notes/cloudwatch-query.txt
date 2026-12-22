@@ -1,0 +1,4 @@
+SOURCE "RazakVPCFlowLogsGroup" START=-3600s END=0s
+| fields @timestamp, @message
+| sort @timestamp desc
+| limit 7
